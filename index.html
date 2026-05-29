@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Ink — A Personal Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">The Ink</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="post.html">Latest Post</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+    <div class="header-rule"></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-label">Est. 2025 · Personal Writing</p>
+      <h1>Thoughts, stories,<br><em>and curiosities.</em></h1>
+      <p class="hero-sub">A quiet corner of the internet where words still matter.</p>
+    </section>
+
+    <section class="posts">
+      <div class="section-label">Recent Posts</div>
+
+      <article class="post-card featured" onclick="location.href='post.html'">
+        <div class="post-meta">
+          <span class="tag">Reflection</span>
+          <span class="date">May 29, 2025</span>
+        </div>
+        <h2>The Art of Slowing Down in a Fast World</h2>
+        <p>We live in a time when doing nothing feels like failure. But what if the most radical act is to simply pause?</p>
+        <span class="read-more">Read essay →</span>
+      </article>
+
+      <div class="post-grid">
+        <article class="post-card" onclick="location.href='post.html'">
+          <div class="post-meta">
+            <span class="tag">Tech</span>
+            <span class="date">May 15, 2025</span>
+          </div>
+          <h3>Why I Deleted My Social Apps</h3>
+          <p>Three months of social media silence, and what I found on the other side.</p>
+          <span class="read-more">Read →</span>
+        </article>
+
+        <article class="post-card" onclick="location.href='post.html'">
+          <div class="post-meta">
+            <span class="tag">Life</span>
+            <span class="date">Apr 28, 2025</span>
+          </div>
+          <h3>Morning Routines Are Overrated</h3>
+          <p>Everyone's selling the perfect morning. I'm here to tell you mine is a disaster — and that's fine.</p>
+          <span class="read-more">Read →</span>
+        </article>
+
+        <article class="post-card" onclick="location.href='post.html'">
+          <div class="post-meta">
+            <span class="tag">Books</span>
+            <span class="date">Apr 10, 2025</span>
+          </div>
+          <h3>5 Books That Rewired My Brain</h3>
+          <p>Not productivity books. Not self-help. Just five books that genuinely changed how I see things.</p>
+          <span class="read-more">Read →</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-avatar">✍️</div>
+        <div class="about-text">
+          <h2>About the writer</h2>
+          <p>Hi, I'm <strong>Your Name</strong>. I write about ideas, technology, and the small details of daily life. This blog is my notebook — unpolished, honest, ongoing.</p>
+          <p>Based in Mumbai. Fueled by chai and curiosity.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 The Ink · Made with HTML &amp; heart</p>
+  </footer>
+
+</body>
+</html>
